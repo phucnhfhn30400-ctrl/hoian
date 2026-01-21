@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hoi An - Digital Poster</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Noto+Sans:wght@400;700&amp;family=Cinzel:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eebd2b",
+                        "background-light": "#fcfbf8",
+                        "background-dark": "#1b180d",
+                        "accent-brown": "#4a3b22",
+                        "paper": "#fdfbf7",
+                    },
+                    fontFamily: {
+                        "display": ["Cinzel", "serif"],
+                        "serif": ["Noto Serif", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    backgroundImage: {
+                        "paper-texture": "url('data:image/svg+xml,%3Csvg width=\\'100\\' height=\\'100\\' viewBox=\\'0 0 100 100\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cpath d=\\'M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z\\' fill=\\'%234a3b22\\' fill-opacity=\\'0.03\\' fill-rule=\\'evenodd\\'/%3E%3C/svg%3E')"
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif', serif;
+        }
+
+        .poster-shadow {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #fdfbf7;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #4a3b22;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #eebd2b;
+        }
+    </style>
+</head>
+
+<body class="bg-paper text-accent-brown selection:bg-primary selection:text-white overflow-x-hidden bg-paper-texture">
+    <header
+        class="fixed top-0 z-50 w-full bg-paper/95 backdrop-blur-md border-b border-accent-brown/10 shadow-sm transition-all duration-300">
+        <div class="max-w-[1200px] mx-auto px-6 py-5 flex items-center justify-center">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl">temple_buddhist</span>
+                <h2
+                    class="text-accent-brown text-xl font-display font-bold tracking-[0.3em] uppercase border-b-2 border-transparent hover:border-primary transition-colors cursor-default">
+                    Hoi An</h2>
+            </div>
+        </div>
+    </header>
+    <main class="flex flex-col items-center w-full pt-20">
+        <section class="w-full relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center bg-fixed z-0"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCLbJzFeaYzEU-H2lTl-_FL8XQ7uz7GHx9gqUB1zPwJdUUXwLcF8Ai3PCo8a-Av5HcPuXQ4Y_uJha7J-mF-VRxBVi76kobKmrlnDuNoS5z60zCsb-J_K9Z-1mMu5OAbtKf_8_JXOoJknTIqdd-x82C_7m7svcIYS_xnNu3K505Q8yvOJJN3n4rRfDms_TzPhMKjTdwEyawv4dCHSRJPrCPNzxxFbcv-9ac7-gYRYiI4lNd1RqGGCtKDv-761g9Jcp74FAwuk6rqKg");'>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-accent-brown/90 z-10"></div>
+            <div class="relative z-20 text-center px-6 max-w-4xl flex flex-col items-center animate-fade-in-up">
+                <span
+                    class="text-primary font-display tracking-[0.3em] uppercase text-sm md:text-base mb-4 bg-black/30 px-6 py-2 rounded-full backdrop-blur-sm border border-primary/30">Vietnam's
+                    Ancient Soul</span>
+                <h1
+                    class="text-white font-display text-5xl md:text-7xl lg:text-9xl font-bold leading-none mb-6 text-shadow">
+                    Hoi An<br /><span
+                        class="text-primary italic font-serif text-3xl md:text-5xl font-normal block mt-4 tracking-wide">Eternal
+                        Beauty</span></br>
+                </h1>
+                <div class="w-32 h-1 bg-primary mb-10 mx-auto"></div>
+
+                <div class="text-white/50 animate-bounce">
+                    <span class="material-symbols-outlined text-4xl">keyboard_arrow_down</span>
+                </div>
+            </div>
+        </section>
+        <section class="w-full py-32 px-6 relative bg-paper" id="heritage">
+            <div class="max-w-[1000px] mx-auto grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-5 relative">
+                    <div class="absolute -top-4 -left-4 w-full h-full border-2 border-primary/30 z-0"></div>
+                    <img alt="Traditional Pattern"
+                        class="relative z-10 w-full h-auto object-cover grayscale opacity-20 absolute inset-0 mix-blend-multiply hidden"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9esnNuBBNajiLjO748Jwqdbdy-PrDrFl6a8DwKobz3i5DkD1VvPfDv6Wb2raJX0nFqqghIN4NUq9RpiVDFOHDCRCs49svoaJWdBREC-RYFtc8csLFb5dmjEbTxK5xQzgJWKBFqzPg9epiy95xfk0ubvkEmaqs84wsXSJJkZNDhYlk9NAxI2ZpfP8ayd8p6PnghCK9cWU9FM5aZ-RGAftc8lu78bI_dbGxLJ4aLYO1lFO9ldf1Z9SI-Cx4yRolWy43T3AeSwHrJw" />
+                    <div class="relative z-10 aspect-[4/5] bg-accent-brown overflow-hidden shadow-2xl">
+                        <img alt="Hoi An Heritage"
+                            class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-1000"
+                            src="./iStock-1510934920-HEADERMOBILE.webp" />
+                    </div>
+                </div>
+                <div class="md:col-span-7 space-y-8">
+                    <div class="flex items-center gap-4 border-b border-accent-brown/10 pb-4">
+                        <span class="text-6xl font-display text-primary/40 font-bold -mt-2">01.</span>
+                        <h2 class="text-4xl md:text-5xl font-display font-bold text-accent-brown">Welcome to<br />Hoi An
+                        </h2>
+                    </div>
+                    <p
+                        class="text-lg text-accent-brown/80 leading-relaxed font-serif first-letter:text-5xl first-letter:font-display first-letter:text-primary first-letter:float-left first-letter:mr-3">
+                        Hoi An Ancient Town is an exceptionally well-preserved example of a South-East Asian trading
+                        port dating from the 15th to the 19th century. Its buildings and its street plan reflect the
+                        influences, both indigenous and foreign, that have combined to produce this unique heritage
+                        site.
+                    </p>
+                    <p class="text-lg text-accent-brown/80 leading-relaxed font-serif">
+                        Walking through Hoi An is like stepping back in time. The fusion of Chinese, Japanese, and
+                        French colonial architecture creates a mesmerizing tapestry of history etched into every wall
+                        and alleyway.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="w-full py-32 px-6 bg-[#f4ebd0]" id="architecture">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-20">
+                    <span class="text-accent-brown/60 font-display tracking-[0.2em] uppercase text-sm">Chapter 02</span>
+                    <h2 class="text-4xl md:text-6xl font-display font-bold text-accent-brown mt-4">Architectural
+                        Landmarks</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto mt-8"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                    <div class="group bg-paper p-8 shadow-lg border border-accent-brown/5">
+                        <div class="aspect-[16/9] overflow-hidden mb-8 relative shadow-inner">
+                            <div class="absolute inset-0 bg-black/10 transition-colors z-10"></div>
+                            <img alt="Bridge Pagoda" class="w-full h-full object-cover filter sepia-[.2] contrast-125"
+                                src="./chua-cau-nhat-ban-hoi-an21.jpg" />
+                        </div>
+                        <h3 class="text-3xl font-display font-bold mb-4 text-accent-brown">Bridge Pagoda</h3>
+                        <p class="text-accent-brown/70 font-serif leading-loose text-lg">
+                            Constructed in the 1590s by the Japanese community, this iconic bridge (Chua Cau) links the
+                            Japanese and Chinese quarters. It stands as a symbol of peace and cultural intersection.
+                        </p>
+                    </div>
+                    <div class="group bg-paper p-8 shadow-lg border border-accent-brown/5">
+                        <div class="aspect-[16/9] overflow-hidden mb-8 relative shadow-inner">
+                            <div class="absolute inset-0 bg-black/10 transition-colors z-10"></div>
+                            <img alt="Assembly Halls" class="w-full h-full object-cover filter sepia-[.2] contrast-125"
+                                src="./images.jpg" />
+                        </div>
+                        <h3 class="text-3xl font-display font-bold mb-4 text-accent-brown">Chinese Assembly Halls</h3>
+                        <p class="text-accent-brown/70 font-serif leading-loose text-lg">
+                            Built by Chinese merchants to honor their ancestors and deities. These halls, such as Phuc
+                            Kien and Trieu Chau, are masterpieces of wood carving and intricate decoration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full py-32 relative overflow-hidden bg-accent-brown text-paper" id="culinary">
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-primary/10 -skew-x-12 transform translate-x-20"></div>
+            <div class="max-w-[1200px] mx-auto px-6 relative z-10">
+                <div class="grid md:grid-cols-2 gap-20 items-center">
+                    <div class="order-2 md:order-1 space-y-10">
+                        <div class="flex items-baseline gap-4">
+                            <span class="text-6xl font-display text-primary font-bold opacity-30">03.</span>
+                            <h2 class="text-5xl md:text-6xl font-display font-bold text-primary">Culinary Treasures</h2>
+                        </div>
+                        <p
+                            class="text-2xl text-paper/80 font-serif italic border-l-4 border-primary pl-6 py-2 leading-relaxed">
+                            "The world's kitchen in a small town."
+                        </p>
+                        <p class="text-lg text-paper/90 leading-loose font-serif">
+                            Hoi An's cuisine is legendary. It’s a subtle blend of flavors that tells the story of the
+                            town's international past. You cannot leave without tasting the local specialties.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mt-8">
+                            <div class="bg-white/5 p-6 border border-white/10 rounded-sm">
+                                <div class="flex items-center gap-3 mb-3 text-primary">
+                                    <span class="material-symbols-outlined text-3xl">ramen_dining</span>
+                                    <h4 class="font-bold font-display text-xl uppercase tracking-wider">Cao Lau</h4>
+                                </div>
+                                <p class="text-base text-paper/70 font-serif">Unique noodles made with water from the
+                                    ancient Ba Le well, served with roast pork and herbs.</p>
+                            </div>
+                            <div class="bg-white/5 p-6 border border-white/10 rounded-sm">
+                                <div class="flex items-center gap-3 mb-3 text-primary">
+                                    <span class="material-symbols-outlined text-3xl">bakery_dining</span>
+                                    <h4 class="font-bold font-display text-xl uppercase tracking-wider">Banh Mi</h4>
+                                </div>
+                                <p class="text-base text-paper/70 font-serif">Often called the best in the world. Crispy
+                                    baguette filled with paté, meats, and pickled vegetables.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 relative">
+                        <div
+                            class="absolute inset-0 border-4 border-primary transform translate-x-6 translate-y-6 opacity-30">
+                        </div>
+                        <div class="relative overflow-hidden aspect-square shadow-2xl">
+                            <img alt="Hoi An Cuisine" class="w-full h-full object-cover" src="./ae0DnGyV.jpg" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full py-32 px-6 bg-paper" id="experiences">
+            <div class="max-w-[1200px] mx-auto text-center mb-20">
+                <span class="text-accent-brown/60 font-display tracking-[0.2em] uppercase text-sm">Chapter 04</span>
+                <h2 class="text-4xl md:text-6xl font-display font-bold text-accent-brown mt-4">Immersive Experiences
+                </h2>
+            </div>
+            <div
+                class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-0 border-t border-b border-accent-brown/10">
+                <div class="relative group cursor-default overflow-hidden h-[600px] border-r border-accent-brown/10">
+                    <img alt="Lantern Festival"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter grayscale-[30%] group-hover:grayscale-0"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLbJzFeaYzEU-H2lTl-_FL8XQ7uz7GHx9gqUB1zPwJdUUXwLcF8Ai3PCo8a-Av5HcPuXQ4Y_uJha7J-mF-VRxBVi76kobKmrlnDuNoS5z60zCsb-J_K9Z-1mMu5OAbtKf_8_JXOoJknTIqdd-x82C_7m7svcIYS_xnNu3K505Q8yvOJJN3n4rRfDms_TzPhMKjTdwEyawv4dCHSRJPrCPNzxxFbcv-9ac7-gYRYiI4lNd1RqGGCtKDv-761g9Jcp74FAwuk6rqKg" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-accent-brown/90 via-accent-brown/20 to-transparent opacity-80">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-10 w-full">
+                        <span
+                            class="text-primary text-xs font-bold tracking-[0.3em] uppercase mb-4 block border-l-2 border-primary pl-3">Culture</span>
+                        <h3 class="text-3xl font-display font-bold text-white mb-4">Lantern Making Class</h3>
+                        <p class="text-white/80 font-serif text-lg leading-relaxed">
+                            Create your own colorful lantern, the symbol of luck and happiness in Hoi An.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative group cursor-default overflow-hidden h-[600px] border-r border-accent-brown/10">
+                    <img alt="Boat Trip"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter grayscale-[30%] group-hover:grayscale-0"
+                        src="./hoai-river-boat-6.png" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-accent-brown/90 via-accent-brown/20 to-transparent opacity-80">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-10 w-full">
+                        <span
+                            class="text-primary text-xs font-bold tracking-[0.3em] uppercase mb-4 block border-l-2 border-primary pl-3">Adventure</span>
+                        <h3 class="text-3xl font-display font-bold text-white mb-4">Hoai River Boat Trip</h3>
+                        <p class="text-white/80 font-serif text-lg leading-relaxed">
+                            Drift along the Hoai River at sunset and release a candle lantern for good fortune.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative group cursor-default overflow-hidden h-[600px]">
+                    <img alt="Tailoring"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter grayscale-[30%] group-hover:grayscale-0"
+                        src="./bao-khanh-silk-1246x800.jpg" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-accent-brown/90 via-accent-brown/20 to-transparent opacity-80">
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-10 w-full">
+                        <span
+                            class="text-primary text-xs font-bold tracking-[0.3em] uppercase mb-4 block border-l-2 border-primary pl-3">Fashion</span>
+                        <h3 class="text-3xl font-display font-bold text-white mb-4">Express Tailoring</h3>
+                        <p class="text-white/80 font-serif text-lg leading-relaxed">
+                            Get custom-made clothes from world-renowned tailors within 24 hours.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="w-full bg-accent-brown text-paper/60 py-20 px-6 font-serif border-t-4 border-primary/20">
+        <div class="max-w-[1200px] mx-auto flex flex-col items-center gap-8 text-center">
+            <div class="flex flex-col items-center gap-4">
+                <span class="material-symbols-outlined text-primary text-5xl opacity-80">temple_buddhist</span>
+                <h2 class="text-3xl font-display font-bold tracking-[0.5em] uppercase text-paper">Hoi An</h2>
+                <div class="w-12 h-[1px] bg-primary/50"></div>
+                <p class="text-lg italic text-paper/80 font-serif max-w-lg">
+                    "A place where time stands still, and memory is etched in every stone."
+                </p>
+            </div>
+            <div class="text-xs opacity-40 mt-8 font-sans tracking-widest uppercase">
+                <p>© 2024 Hoi An Tourism. Digital Storytelling Series.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
